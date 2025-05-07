@@ -1,0 +1,212 @@
+[
+    {
+      "id": "1",
+      "name": "TechNova",
+      "logo": "https://i.ibb.co/Y3PbV1T/technova-logo.png",
+      "location": "San Francisco, CA",
+      "website": "https://technova.com",
+      "industry": "Software Development",
+      "jobs": [
+        {
+          "id": "job-001",
+          "title": "Frontend Developer",
+          "bannerImage": "https://i.ibb.co/nrwMQh6/frontend-banner.jpg",
+          "location": "Remote",
+          "salary": "$70,000 - $90,000",
+          "jobType": "Full-time",
+          "description": "Develop and maintain the user interface of our core product.",
+          "requirements": [
+            "Proficient in React and Tailwind CSS",
+            "Experience with REST APIs",
+            "Knowledge of version control (Git)",
+            "Good UI/UX understanding"
+          ]
+        },
+        {
+          "id": "job-002",
+          "title": "Backend Developer",
+          "bannerImage": "https://i.ibb.co/kGpw9C5/backend-banner.jpg",
+          "location": "San Francisco, CA",
+          "salary": "$85,000 - $100,000",
+          "jobType": "Full-time",
+          "description": "Build and optimize server-side logic and APIs.",
+          "requirements": [
+            "Experience with Node.js and MongoDB",
+            "Knowledge of authentication systems",
+            "Strong problem-solving skills",
+            "Familiarity with cloud platforms"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "HealthSync",
+      "logo": "https://i.ibb.co/NnbCm5r/healthsync-logo.png",
+      "location": "New York, NY",
+      "website": "https://healthsync.org",
+      "industry": "Healthcare Technology",
+      "jobs": [
+        {
+          "id": "job-003",
+          "title": "Data Analyst",
+          "bannerImage": "https://i.ibb.co/LvYJFSX/data-analyst-banner.jpg",
+          "location": "Remote",
+          "salary": "$65,000 - $80,000",
+          "jobType": "Full-time",
+          "description": "Analyze healthcare data to improve treatment outcomes.",
+          "requirements": [
+            "Experience with SQL and Excel",
+            "Understanding of healthcare datasets",
+            "Strong data visualization skills",
+            "Knowledge of Python or R"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "EcoBuild",
+      "logo": "https://i.ibb.co/fdkqW2j/ecobuild-logo.png",
+      "location": "Austin, TX",
+      "website": "https://ecobuild.com",
+      "industry": "Sustainable Architecture",
+      "jobs": [
+        {
+          "id": "job-004",
+          "title": "Architect Intern",
+          "bannerImage": "https://i.ibb.co/ctMcN1R/architecture-banner.jpg",
+          "location": "Austin, TX",
+          "salary": "$40,000 - $50,000",
+          "jobType": "Internship",
+          "description": "Assist senior architects in drafting and site planning.",
+          "requirements": [
+            "Familiarity with AutoCAD and SketchUp",
+            "Creative and collaborative mindset",
+            "Bachelor's in Architecture"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "FoodieFleet",
+      "logo": "https://i.ibb.co/s61LgN6/foodiefleet-logo.png",
+      "location": "Chicago, IL",
+      "website": "https://foodiefleet.com",
+      "industry": "Food Delivery",
+      "jobs": [
+        {
+          "id": "job-005",
+          "title": "Delivery App UI Designer",
+          "bannerImage": "https://i.ibb.co/G9H7G1T/ui-designer-banner.jpg",
+          "location": "Remote",
+          "salary": "$60,000 - $75,000",
+          "jobType": "Contract",
+          "description": "Design sleek, intuitive app interfaces.",
+          "requirements": [
+            "Proficiency in Figma/Sketch",
+            "Portfolio of mobile UI work",
+            "Understanding of user flows"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "FinGuard",
+      "logo": "https://i.ibb.co/GCch4BN/finguard-logo.png",
+      "location": "Boston, MA",
+      "website": "https://finguard.io",
+      "industry": "Cybersecurity",
+      "jobs": [
+        {
+          "id": "job-006",
+          "title": "Security Analyst",
+          "bannerImage": "https://i.ibb.co/s9ghrHc/security-banner.jpg",
+          "location": "Boston, MA",
+          "salary": "$90,000 - $110,000",
+          "jobType": "Full-time",
+          "description": "Monitor and enhance system security protocols.",
+          "requirements": [
+            "Experience with SIEM tools",
+            "Knowledge of OWASP top 10",
+            "Certifications like CEH or CompTIA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "EduVerse",
+      "logo": "https://i.ibb.co/F4rB6z3/eduverse-logo.png",
+      "location": "Seattle, WA",
+      "website": "https://eduverse.io",
+      "industry": "EdTech",
+      "jobs": [
+        {
+          "id": "job-007",
+          "title": "Course Content Developer",
+          "bannerImage": "https://i.ibb.co/GFd1CQ4/edu-banner.jpg",
+          "location": "Remote",
+          "salary": "$55,000 - $70,000",
+          "jobType": "Part-time",
+          "description": "Create interactive online course materials.",
+          "requirements": [
+            "Experience with LMS platforms",
+            "Excellent writing skills",
+            "Subject matter expertise"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "GreenWheels",
+      "logo": "https://i.ibb.co/dKtQn4x/greenwheels-logo.png",
+      "location": "Portland, OR",
+      "website": "https://greenwheels.org",
+      "industry": "Electric Vehicles",
+      "jobs": [
+        {
+          "id": "job-008",
+          "title": "Mechanical Engineer",
+          "bannerImage": "https://i.ibb.co/6DxFQ2n/mechanical-banner.jpg",
+          "location": "On-site",
+          "salary": "$75,000 - $95,000",
+          "jobType": "Full-time",
+          "description": "Design and test electric vehicle components.",
+          "requirements": [
+            "Degree in Mechanical Engineering",
+            "Experience with CAD tools",
+            "Knowledge of EV systems"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "name": "ArtisanMarket",
+      "logo": "https://i.ibb.co/Y7mkdLZ/artisan-logo.png",
+      "location": "Los Angeles, CA",
+      "website": "https://artisanmarket.com",
+      "industry": "E-commerce",
+      "jobs": [
+        {
+          "id": "job-009",
+          "title": "E-Commerce Manager",
+          "bannerImage": "https://i.ibb.co/q9qzXCr/ecommerce-banner.jpg",
+          "location": "Hybrid",
+          "salary": "$65,000 - $85,000",
+          "jobType": "Full-time",
+          "description": "Manage online store operations and product listings.",
+          "requirements": [
+            "Experience with Shopify or WooCommerce",
+            "Digital marketing skills",
+            "Strong analytical mindset"
+          ]
+        }
+      ]
+    }
+  ]
+  
