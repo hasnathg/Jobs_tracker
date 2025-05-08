@@ -1,7 +1,9 @@
-import React from 'react';
+import React, { use } from 'react';
 import { NavLink } from 'react-router';
+import { AuthContext } from '../../provider/AuthProvider';
 
 const Navbar = () => {
+  const {user}=use(AuthContext);
     return (
         <div className="navbar bg-base-100 shadow-sm mx-auto px-4">
   <div className="navbar-start">
@@ -21,6 +23,7 @@ const Navbar = () => {
     
   </div>
   <div className="navbar-end flex gap-5">
+    <div className=''>{user && user.email} </div>
     
   <NavLink to="/" className="btn">Home</NavLink>
     <NavLink to="/auth/login" className="btn">Login</NavLink>
