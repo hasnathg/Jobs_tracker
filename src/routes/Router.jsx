@@ -7,6 +7,7 @@ import Profile from "../pages/Profile";
 import CompanyList from "../pages/CompanyList";
 import CompanyDetails from "../pages/CompanyDetails";
 import NotFound from "../pages/NotFound";
+import AuthLayout from "../HomeLayout/AuthLayout";
 
 const router = createBrowserRouter([
     {
@@ -20,22 +21,25 @@ const router = createBrowserRouter([
           element: <Home />,
           loader: () => fetch('/Companies.json'),
         },
-        {
-          path: "/login",
-          element: <Login></Login>
-        },
+        
         {
           path: "/auth",
-          element: <h3>Authentication Layout</h3>
+          element: <AuthLayout></AuthLayout>,
+          children:[
+            {
+              path: "/auth/Login",
+              element: <Login></Login>,
+            },
+            {
+              path: "/auth/Register",
+              element: <Register></Register>,
+            },
+           
+          ]
+
         },
-        // {
-        //     path: "/login",
-        //     element: <Login></Login>
-        //   },
-          {
-            path: "/Register",
-            element: <Register></Register>
-          },
+       
+         
           {
             path: "/Profile",
             element: <Profile></Profile>

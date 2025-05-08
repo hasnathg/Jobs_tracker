@@ -22,8 +22,9 @@ const Navbar = () => {
   </div>
   <div className="navbar-end flex gap-5">
     
-    <NavLink className="btn">Login</NavLink>
-    <NavLink className="btn">Register</NavLink>
+  <NavLink to="/" className="btn">Home</NavLink>
+    <NavLink to="/auth/login" className="btn">Login</NavLink>
+    <NavLink to="/auth/Register" className="btn">Register</NavLink>
 
   </div>
 </div>
