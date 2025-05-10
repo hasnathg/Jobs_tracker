@@ -3,7 +3,14 @@ import { NavLink } from 'react-router';
 import { AuthContext } from '../../provider/AuthProvider';
 
 const Navbar = () => {
-  const {user}=use(AuthContext);
+  const {user, logOut}=use(AuthContext);
+  const handleLogOut=()=>{
+     logOut().then(() => {
+      alert("You Logged Out")
+    }).catch((error) => {
+      // An error happened.
+    });
+  }
     return (
         <div className="navbar bg-base-100 shadow-sm mx-auto px-4">
   <div className="navbar-start">
@@ -26,11 +33,31 @@ const Navbar = () => {
     <div className=''>{user && user.email} </div>
     
   <NavLink to="/" className="btn">Home</NavLink>
-    <NavLink to="/auth/login" className="btn">Login</NavLink>
-    <NavLink to="/auth/Register" className="btn">Register</NavLink>
+  
+  {
+    user? (<button onClick={handleLogOut} className='btn'>Log Out</button>) :(<NavLink to="/auth/login" className="btn">Login</NavLink>)
+  }
+   
+   {/* <NavLink to="/auth/Register" className="btn">Register</NavLink> */}
+   {
+  user ? (
+    <NavLink to="/profile" className="btn btn-circle">
+      <img
+        src={user.photoURL || "/default-avatar.png"}
+        alt="Profile"
+        className="w-10 h-10 rounded-full"
+      />
+    </NavLink>
+  ) : (
+    <NavLink to="/auth/register" className="btn">Register</NavLink>
+  )
+}
+
 
   </div>
 </div>
+
+
     );
 };
 
