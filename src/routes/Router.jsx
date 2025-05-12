@@ -8,6 +8,7 @@ import CompanyList from "../pages/CompanyList";
 import CompanyDetails from "../pages/CompanyDetails";
 import NotFound from "../pages/NotFound";
 import AuthLayout from "../HomeLayout/AuthLayout";
+import PrivateRoute from "../provider/PrivateRoute";
 
 const router = createBrowserRouter([
     {
@@ -51,7 +52,9 @@ const router = createBrowserRouter([
           },
           {
             path: "/company/:id",
-            element: <CompanyDetails></CompanyDetails>,
+            element: <PrivateRoute>
+              <CompanyDetails></CompanyDetails>
+            </PrivateRoute>,
             loader: () => fetch('/Companies.json'),
           },
       ]
