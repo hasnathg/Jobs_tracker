@@ -1,25 +1,49 @@
-import React, { use } from 'react';
-import { Link } from 'react-router';
+import React, { use, useState } from 'react';
+import { Link, useNavigate } from 'react-router';
 import { AuthContext } from '../provider/AuthProvider';
 
 const Register = () => {
+    const [nameError,setNameError]=useState("");
+    const [passwordError, setPasswordError] = useState("");
     const {createUser,setUser}=use(AuthContext);
+    const navigate = useNavigate();
+
     const handleRegister =(e)=>{
        e.preventDefault();
        const form =e.target;
        const name = form.name.value;
+
+       if(name.length<4){
+        setNameError("Name should be more than 3 characters ");
+        return;
+       }else{
+        setNameError("");
+       }
+
+       const password = form.password.value;
+
+       const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z]).{6,}$/; // At least one lowercase, one uppercase, and at least 6 characters
+    if (!passwordRegex.test(password)) {
+      setPasswordError("Password must be at least 6 characters, include both uppercase and lowercase letters.");
+      return;
+    } else {
+      setPasswordError(""); // Clear the password error if valid
+    }
+
        const photo = form.photo.value;
        const email = form.email.value;
-       const password = form.password.value;
+      //  const password = form.password.value;
+
        createUser(email,password)
        .then((result)=>{
         const user = result.user;
         setUser(user);
+        navigate("/");
        })
        .catch((error) => {
-        const errorCode = error.code;
-        const errorMessage = error.message;
-        alert(errorMessage);
+        // const errorCode = error.code;
+        // const errorMessage = error.message;
+        alert(error.message);
       });
     
     }
@@ -33,6 +57,8 @@ const Register = () => {
                    <input name="name" type="text" className="input" placeholder="Name"
                    required />
 
+                   {nameError && <p className="text-xs text-error">{nameError}</p>}
+
                    <label className="label">Photo URL</label>
                    <input name='photo' type="text" className="input" placeholder="Photo URL" required />
 
@@ -41,6 +67,7 @@ const Register = () => {
 
                    <label className="label">Password</label>
                    <input name='password' type="password" className="input" placeholder="Password" required/>
+                   {passwordError && <p className="text-xs text-error">{passwordError}</p>}
 
                    
                    <button type='submit' className="btn btn-neutral mt-4 ">Register</button>
