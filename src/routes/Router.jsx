@@ -43,7 +43,9 @@ const router = createBrowserRouter([
          
           {
             path: "/Profile",
-            element: <Profile></Profile>
+            element: <PrivateRoute>
+              <Profile></Profile>
+            </PrivateRoute>
           },
           {
             path: "/companies",
