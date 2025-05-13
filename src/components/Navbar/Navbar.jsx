@@ -1,12 +1,14 @@
 import React, { use } from 'react';
 import { NavLink } from 'react-router';
 import { AuthContext } from '../../provider/AuthProvider';
+import { toast } from 'react-toastify';
 
 const Navbar = () => {
   const {user, logOut}=use(AuthContext);
   const handleLogOut=()=>{
      logOut().then(() => {
-      alert("You Logged Out")
+      // alert("You Logged Out")
+      toast.success("Logged out successfully")
     }).catch((error) => {
       // An error happened.
     });
@@ -38,7 +40,6 @@ const Navbar = () => {
     user? (<button onClick={handleLogOut} className='btn'>Log Out</button>) :(<NavLink to="/auth/login" className="btn">Login</NavLink>)
   }
    
-   {/* <NavLink to="/auth/Register" className="btn">Register</NavLink> */}
    {
   user ? (
     <NavLink to="/profile" className="btn btn-circle">

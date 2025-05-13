@@ -1,17 +1,22 @@
 import React, { use, useState } from 'react';
 import { Link, useNavigate } from 'react-router';
 import { AuthContext } from '../provider/AuthProvider';
+import { getAuth, updateProfile } from 'firebase/auth';
 
 const Register = () => {
     const [nameError,setNameError]=useState("");
     const [passwordError, setPasswordError] = useState("");
-    const {createUser,setUser}=use(AuthContext);
+    const {createUser,setUser,updateUser}=use(AuthContext);
     const navigate = useNavigate();
+    const auth = getAuth();
 
     const handleRegister =(e)=>{
        e.preventDefault();
        const form =e.target;
        const name = form.name.value;
+       const photo = form.photo.value;
+       const email = form.email.value;
+       const password = form.password.value;
 
        if(name.length<4){
         setNameError("Name should be more than 3 characters ");
@@ -20,33 +25,42 @@ const Register = () => {
         setNameError("");
        }
 
-       const password = form.password.value;
+      //  const password = form.password.value;
 
        const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z]).{6,}$/; // At least one lowercase, one uppercase, and at least 6 characters
     if (!passwordRegex.test(password)) {
       setPasswordError("Password must be at least 6 characters, include both uppercase and lowercase letters.");
       return;
     } else {
-      setPasswordError(""); // Clear the password error if valid
+      setPasswordError("");
     }
 
-       const photo = form.photo.value;
-       const email = form.email.value;
-      //  const password = form.password.value;
+     createUser(email, password)
+    .then((result) => {
+      const createdUser = result.user;
 
-       createUser(email,password)
-       .then((result)=>{
-        const user = result.user;
-        setUser(user);
-        navigate("/");
-       })
-       .catch((error) => {
-        // const errorCode = error.code;
-        // const errorMessage = error.message;
-        alert(error.message);
-      });
+      // Update display name and photo
+      updateProfile(createdUser, {
+        displayName: name,
+        photoURL: photo,
+      })
+        .then(() => {
+          createdUser.reload().then(() => {
+            const reloadedUser = getAuth().currentUser;
+            setUser(reloadedUser);
+            navigate("/");
+          });
+        })
+        .catch((error) => {
+          console.error("Profile update error:", error);
+        });
+    })
+    .catch((error) => {
+      alert(error.message);
+      console.error("Registration error:", error);
+    });
+};
     
-    }
     return (
        <div className='flex justify-center min-h-screen items-center'>
                    <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl py-5 ">
