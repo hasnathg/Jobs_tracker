@@ -5,12 +5,12 @@ import { initializeApp } from "firebase/app";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyAUqobrcQzkIKmgOe74tTCK6zurc2TVoe4",
-  authDomain: "jobs-tracker-8d090.firebaseapp.com",
-  projectId: "jobs-tracker-8d090",
-  storageBucket: "jobs-tracker-8d090.firebasestorage.app",
-  messagingSenderId: "420008603337",
-  appId: "1:420008603337:web:f535c5dd198080d468e718"
+  apiKey: import.meta.env.VITE_apiKey,
+  authDomain: import.meta.env.VITE_authDomain,
+  projectId: import.meta.env.VITE_projectId,
+  storageBucket: import.meta.env.VITE_storageBucket,
+  messagingSenderId: import.meta.env.VITE_messagingSenderID,
+  appId: import.meta.env.VITE_appId,
 };
 
 // Initialize Firebase

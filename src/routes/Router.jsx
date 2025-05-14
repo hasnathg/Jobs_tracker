@@ -12,6 +12,7 @@ import PrivateRoute from "../provider/PrivateRoute";
 import About from "../pages/About";
 import ForgotPassword from "../pages/ForgotPassword";
 import UpdateProfile from "../pages/UpdateProfile";
+import Loading from "../pages/Loading";
 
 
 const router = createBrowserRouter([
@@ -56,6 +57,7 @@ const router = createBrowserRouter([
             path: "/companies",
             element: <CompanyList></CompanyList>,
             loader: () => fetch('/Companies.json'),
+            hydrateFallbackElement: <Loading></Loading>,
             
           },
           {
@@ -64,6 +66,7 @@ const router = createBrowserRouter([
               <CompanyDetails></CompanyDetails>
             </PrivateRoute>,
             loader: () => fetch('/Companies.json'),
+            hydrateFallbackElement: <Loading></Loading>,
           },
       ]
     },
