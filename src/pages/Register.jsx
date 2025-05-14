@@ -25,7 +25,7 @@ const Register = () => {
         setNameError("");
        }
 
-      //  const password = form.password.value;
+      
 
        const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z]).{6,}$/; // At least one lowercase, one uppercase, and at least 6 characters
     if (!passwordRegex.test(password)) {
@@ -52,12 +52,12 @@ const Register = () => {
           });
         })
         .catch((error) => {
-          console.error("Profile update error:", error);
+          
         });
     })
     .catch((error) => {
       alert(error.message);
-      console.error("Registration error:", error);
+      
     });
 };
     
