@@ -56,6 +56,7 @@ const router = createBrowserRouter([
             path: "/companies",
             element: <CompanyList></CompanyList>,
             loader: () => fetch('/Companies.json'),
+            
           },
           {
             path: "/company/:id",
