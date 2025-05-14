@@ -10,6 +10,8 @@ import NotFound from "../pages/NotFound";
 import AuthLayout from "../HomeLayout/AuthLayout";
 import PrivateRoute from "../provider/PrivateRoute";
 import About from "../pages/About";
+import ForgotPassword from "../pages/ForgotPassword";
+
 
 const router = createBrowserRouter([
     {
@@ -70,7 +72,13 @@ const router = createBrowserRouter([
     {
               path: "/about",
               element: <About></About>
-            }
+     },
+     {
+      path: '/auth/forgot-password',
+      element: <ForgotPassword />
+     }
+
+            
   ]);
   
 

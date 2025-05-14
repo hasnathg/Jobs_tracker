@@ -76,7 +76,20 @@ const Login = () => {
             required
              />
 
-            <div><a className="link link-hover">Forgot password?</a></div>
+            {/* <div><a className="link link-hover">Forgot password?</a></div> */}
+             {/* <button onClick={handleResetPassword}>Forgot Password?</button>
+             {error && <p>{error}</p>} */}
+
+             <div>
+              <Link
+              to="/auth/forgot-password"
+              state={{ email: document.querySelector('input[name="email"]')?.value || '' }}
+              className="link link-hover text-sm text-blue-500 mt-2 block"
+            >
+              Forgot password?
+            </Link>
+
+             </div>
 
             {error && <p className='text-red-400 text-xs'>{error}</p>}
             <button type='submit' className="btn btn-neutral mt-4 ">Login</button>
