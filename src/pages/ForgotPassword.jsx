@@ -3,6 +3,9 @@ import { AuthContext } from '../provider/AuthProvider';
 // import { useLocation, useNavigate } from 'react-router-dom';
 import { toast } from 'react-toastify';
 import { useLocation, useNavigate } from 'react-router';
+import Navbar from '../components/Navbar/Navbar';
+import Footer from '../components/Footer/Footer';
+
 
 const ForgotPassword = () => {
   const { resetPassword } = useContext(AuthContext);
@@ -35,6 +38,9 @@ const ForgotPassword = () => {
   };
 
   return (
+<div>
+    <Navbar></Navbar>
+
     <div className="flex justify-center items-center min-h-screen">
       <div className="card bg-base-100 w-full max-w-sm shadow-xl p-6">
         <h2 className="text-2xl font-semibold text-center">Reset Password</h2>
@@ -54,6 +60,9 @@ const ForgotPassword = () => {
         </form>
       </div>
     </div>
+
+    <Footer></Footer>
+</div>
   );
 };
 

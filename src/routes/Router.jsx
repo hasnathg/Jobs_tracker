@@ -11,6 +11,7 @@ import AuthLayout from "../HomeLayout/AuthLayout";
 import PrivateRoute from "../provider/PrivateRoute";
 import About from "../pages/About";
 import ForgotPassword from "../pages/ForgotPassword";
+import UpdateProfile from "../pages/UpdateProfile";
 
 
 const router = createBrowserRouter([
@@ -76,7 +77,11 @@ const router = createBrowserRouter([
      {
       path: '/auth/forgot-password',
       element: <ForgotPassword />
-     }
+     },
+     {
+      path: "/update-profile",
+      element: <PrivateRoute><UpdateProfile /></PrivateRoute>, 
+}
 
             
   ]);
