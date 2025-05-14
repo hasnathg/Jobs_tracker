@@ -2,7 +2,7 @@
     {
       "id": "1",
       "name": "TechNova",
-      "logo": "https://i.ibb.co/Y3PbV1T/technova-logo.png",
+      "logo": "https://i.ibb.co/kssXPmhX/technova.jpg",
       "location": "San Francisco, CA",
       "website": "https://technova.com",
       "industry": "Software Development",
@@ -10,7 +10,7 @@
         {
           "id": "job-001",
           "title": "Frontend Developer",
-          "bannerImage": "https://i.ibb.co/nrwMQh6/frontend-banner.jpg",
+          "bannerImage": "https://i.ibb.co/kssXPmhX/technova.jpg",
           "location": "Remote",
           "salary": "$70,000 - $90,000",
           "jobType": "Full-time",
@@ -25,7 +25,7 @@
         {
           "id": "job-002",
           "title": "Backend Developer",
-          "bannerImage": "https://i.ibb.co/kGpw9C5/backend-banner.jpg",
+          "bannerImage": "https://i.ibb.co/kssXPmhX/technova.jpg",
           "location": "San Francisco, CA",
           "salary": "$85,000 - $100,000",
           "jobType": "Full-time",
@@ -41,16 +41,16 @@
     },
     {
       "id": "2",
-      "name": "HealthSync",
-      "logo": "https://i.ibb.co/NnbCm5r/healthsync-logo.png",
+      "name": "Trello",
+      "logo": "https://i.ibb.co/yB8Y6qSm/trello.jpg",
       "location": "New York, NY",
-      "website": "https://healthsync.org",
-      "industry": "Healthcare Technology",
+      "website": "https://trello.com/",
+      "industry": "Product Solution",
       "jobs": [
         {
           "id": "job-003",
           "title": "Data Analyst",
-          "bannerImage": "https://i.ibb.co/LvYJFSX/data-analyst-banner.jpg",
+          "bannerImage": "https://i.ibb.co/yB8Y6qSm/trello.jpg",
           "location": "Remote",
           "salary": "$65,000 - $80,000",
           "jobType": "Full-time",
@@ -67,7 +67,7 @@
     {
       "id": "3",
       "name": "EcoBuild",
-      "logo": "https://i.ibb.co/fdkqW2j/ecobuild-logo.png",
+      "logo": "https://i.ibb.co/JwsnrYNH/ecobuild.jpg",
       "location": "Austin, TX",
       "website": "https://ecobuild.com",
       "industry": "Sustainable Architecture",
@@ -75,7 +75,7 @@
         {
           "id": "job-004",
           "title": "Architect Intern",
-          "bannerImage": "https://i.ibb.co/ctMcN1R/architecture-banner.jpg",
+          "bannerImage": "https://i.ibb.co/JwsnrYNH/ecobuild.jpg",
           "location": "Austin, TX",
           "salary": "$40,000 - $50,000",
           "jobType": "Internship",
@@ -90,16 +90,16 @@
     },
     {
       "id": "4",
-      "name": "FoodieFleet",
-      "logo": "https://i.ibb.co/s61LgN6/foodiefleet-logo.png",
+      "name": "Qualtrics",
+      "logo": "https://i.ibb.co/2X9JkRn/qualictics.jpg",
       "location": "Chicago, IL",
-      "website": "https://foodiefleet.com",
+      "website": "https://www.qualtrics.com/",
       "industry": "Food Delivery",
       "jobs": [
         {
           "id": "job-005",
           "title": "Delivery App UI Designer",
-          "bannerImage": "https://i.ibb.co/G9H7G1T/ui-designer-banner.jpg",
+          "bannerImage": "https://i.ibb.co/2X9JkRn/qualictics.jpg",
           "location": "Remote",
           "salary": "$60,000 - $75,000",
           "jobType": "Contract",
@@ -114,16 +114,16 @@
     },
     {
       "id": "5",
-      "name": "FinGuard",
-      "logo": "https://i.ibb.co/GCch4BN/finguard-logo.png",
+      "name": "Accenture",
+      "logo": "https://i.ibb.co/m58zcmnW/acenture.jpg",
       "location": "Boston, MA",
-      "website": "https://finguard.io",
-      "industry": "Cybersecurity",
+      "website": "https://www.accenture.com/",
+      "industry": "Supply chain",
       "jobs": [
         {
           "id": "job-006",
           "title": "Security Analyst",
-          "bannerImage": "https://i.ibb.co/s9ghrHc/security-banner.jpg",
+          "bannerImage": "https://i.ibb.co/m58zcmnW/acenture.jpg",
           "location": "Boston, MA",
           "salary": "$90,000 - $110,000",
           "jobType": "Full-time",
@@ -139,7 +139,7 @@
     {
       "id": "6",
       "name": "EduVerse",
-      "logo": "https://i.ibb.co/F4rB6z3/eduverse-logo.png",
+      "logo": "https://i.ibb.co/wZtKqxL2/eduverse.jpg",
       "location": "Seattle, WA",
       "website": "https://eduverse.io",
       "industry": "EdTech",
@@ -147,7 +147,7 @@
         {
           "id": "job-007",
           "title": "Course Content Developer",
-          "bannerImage": "https://i.ibb.co/GFd1CQ4/edu-banner.jpg",
+          "bannerImage": "https://i.ibb.co/wZtKqxL2/eduverse.jpg",
           "location": "Remote",
           "salary": "$55,000 - $70,000",
           "jobType": "Part-time",
@@ -162,16 +162,16 @@
     },
     {
       "id": "7",
-      "name": "GreenWheels",
-      "logo": "https://i.ibb.co/dKtQn4x/greenwheels-logo.png",
+      "name": "Thomas Digital",
+      "logo": "https://i.ibb.co/Ng7BssT5/thomasdegital.jpg",
       "location": "Portland, OR",
-      "website": "https://greenwheels.org",
-      "industry": "Electric Vehicles",
+      "website": "https://thomasdigital.com/",
+      "industry": "Digital Marketing",
       "jobs": [
         {
           "id": "job-008",
           "title": "Mechanical Engineer",
-          "bannerImage": "https://i.ibb.co/6DxFQ2n/mechanical-banner.jpg",
+          "bannerImage": "https://i.ibb.co/Ng7BssT5/thomasdegital.jpg",
           "location": "On-site",
           "salary": "$75,000 - $95,000",
           "jobType": "Full-time",
@@ -186,16 +186,16 @@
     },
     {
       "id": "8",
-      "name": "ArtisanMarket",
-      "logo": "https://i.ibb.co/Y7mkdLZ/artisan-logo.png",
+      "name": "Align",
+      "logo": "https://i.ibb.co/r2mYjxxH/align.jpg",
       "location": "Los Angeles, CA",
-      "website": "https://artisanmarket.com",
-      "industry": "E-commerce",
+      "website": "https://www.align.com/",
+      "industry": "Infrastructure Developer",
       "jobs": [
         {
           "id": "job-009",
           "title": "E-Commerce Manager",
-          "bannerImage": "https://i.ibb.co/q9qzXCr/ecommerce-banner.jpg",
+          "bannerImage": "https://i.ibb.co/r2mYjxxH/align.jpg",
           "location": "Hybrid",
           "salary": "$65,000 - $85,000",
           "jobType": "Full-time",

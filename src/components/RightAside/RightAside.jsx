@@ -6,19 +6,19 @@ const skillResources = [
   {
     id: 1,
     title: 'freeCodeCamp',
-    image: 'https://design-style-guide.freecodecamp.org/downloads/fcc_primary_large.jpg',
+    image: 'https://i.ibb.co/wr2HP3SW/freecode.jpg',
     link: 'https://www.freecodecamp.org/',
   },
   {
     id: 2,
     title: 'Frontend Masters',
-    image: 'https://static.frontendmasters.com/assets/fm-twitter-card.png',
+    image: 'https://i.ibb.co/1t7JPCQ8/frontendmaster.jpg',
     link: 'https://frontendmasters.com/',
   },
   {
     id: 3,
     title: 'MDN Web Docs',
-    image: 'https://developer.mozilla.org/mdn-social-share.0ca9dbda.png',
+    image: 'https://i.ibb.co/B5tWcGjW/mozilla.jpg',
     link: 'https://developer.mozilla.org/',
   },
 ];

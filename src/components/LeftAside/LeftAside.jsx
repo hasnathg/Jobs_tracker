@@ -3,9 +3,9 @@ import { Link } from 'react-router';
 
 const LeftAside = () => {
     return (
-        <div>
+        <div className=''>
            <aside className="bg-white p-4 shadow-sm">
-      <h2 className="text-lg font-semibold mb-4 border-b pb-2">How It Works</h2>
+      <h2 className="text-lg font-semibold mb-4 border-b pb-2 pt-22">How It Works</h2>
       <ol className="space-y-4 text-sm">
         <li className="flex items-start gap-2">
           <span className="text-teal-600 font-bold">1.</span>
@@ -43,13 +43,13 @@ const LeftAside = () => {
           </div>
         </li>
       </ol>
-      <div className="mt-6 text-center">
+      <div className="mt-6 text-center pb-18">
         <Link to="/auth/register" className="btn btn-outline btn-sm w-full">
           Get Started
         </Link>
       </div>
     </aside>
-  );
+  
         </div>
     );
 };
