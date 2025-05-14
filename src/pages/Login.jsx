@@ -1,9 +1,12 @@
-import React, { use, useState } from 'react';
+import React, { use, useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router';
 import { AuthContext } from '../provider/AuthProvider';
 import { toast } from 'react-toastify';
 
 const Login = () => {
+  useEffect(() => {
+    document.title = 'Login - JobsTracker'; // Dynamic title for the Home page
+  }, []);
   const [error, setError]=useState("");
   const {signIn, googleLogIn, resetPassword}= use(AuthContext);
   const location =useLocation();

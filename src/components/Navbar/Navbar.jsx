@@ -35,6 +35,8 @@ const Navbar = () => {
     <div className=''>{user && user.email} </div>
     
   <NavLink to="/" className="btn">Home</NavLink>
+  <NavLink to="/about" className="btn">About</NavLink>
+
   
   {
     user? (<button onClick={handleLogOut} className='btn'>Log Out</button>) :(<NavLink to="/auth/login" className="btn">Login</NavLink>)
